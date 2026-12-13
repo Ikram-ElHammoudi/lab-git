@@ -1,5 +1,10 @@
 * Este es un archivo de ejemplo
 *
 * Estas tres primeras líneas estaban escritas inicialmente
+<<<<<<< HEAD
 *
 * Esta es la copia local
+=======
+* 
+* Esta es la copia de GitHub
+>>>>>>> dc69803cfcea20056611a47862b740aca1f3d9a7
